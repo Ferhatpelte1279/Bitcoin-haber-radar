@@ -1,0 +1,6 @@
+name = "bitcoin-haber-radar"
+main = "worker.js"
+compatibility_date = "2026-12-31"
+
+[triggers]
+crons = ["* * * * *"]
